@@ -1,0 +1,134 @@
+Bro. Im thinking making a site like fiverr, but malaysian-based. You get me ? Cuz malaysia nowadays, its hard to find work. So im thinking even students in malaysia can work if they know their skills. They stuff for this gig site doesnt limited to digital products like fiverr, they can also provide work like metalworks and all, as long as the client provide detailed measurement of the product they wanted. You get me ?
+You said:
+Yea im serious. And im thinking why dont we discuss more on how the project should be. Based on all you showed me, all looks good. But we still need to go through the details for smoother ride.
+You said:
+Seems like you know my vision already. Are there anything you wanna add to your "note"? You can ask me anything regarding this upcoming project. Anything, color palette, style, layout, chatbox, whatever thats vague for you.
+You said:
+1. Visual Identity:
+- Name: (Im thinking something like, Jom Hustle/MyHustler/or something like that)
+- corporate professional only seems boring, lets mix corporate-professional-modern-youthful.
+- Color we'll decide later
+
+2. Layout&Navigation:
+- Fiverr style could work. We can tweak here and there later
+
+3. Chat System
+- Realtime chat is good. Since it wont be limited.
+- can also chat with ai chatbot so that chatbot will find what client need within the site(based on sellers details and description. Its like gpt but the scope will be limited to the site only, but of course the ai bot can response to reasoning and also suggest, the ai chatbot will be the promoter for this site, but engaging the seller still will be the final stop after chatting the ai chatbot, cuz chatbot only act as tour guide for the site/webapps)
+
+4.  Payment & Currency:
+- StripeMYR + FPX + DuitNow
+
+5. mix of the 2, lets the client/seller decide based on their situation
+
+6. Not all people have certs or official working experience, but theres lots of people that have the skills but didnt have black and white to expose their hidden skills. So, maybe at least the seller have to upload few pictures of their work as proof, client approach, they disscuss, conditions agreed to both sides, work done, shipped, courier verified shipment, client approve/auto approve depends on situation. Of course we'll discuss matter in detail so that the path of payment will be scam-proof both seller and client side. 
+
+7. "AI auto-suggests gig titles/descriptions from user’s skill input" - yes
+"AI recommends best workers to clients?" - yes
+"AI auto-writes quotation summaries?" - yes (ai will make 2 summaries: 1) based on chat and provide the summary to both client and seller of the whole conversation. 2) ai auto-writes detailed quotation summaries.
+
+8. I want it to be desktop-first. But it still true that people uses phone more and not all people have pc/laptop. So what do you suggest ?
+
+9. full analytics of course.
+
+10. Im not sure about this. But my vision is, to help unemployed to have no reason to not work and also, i want local rich people/government to see the potential of this webapps and eventually invest, support me, basically give me money or try to buy this from me lol.
+
+Dont go to work yet aite? We need to discuss this until im satisfied and i also what you to take note of what im saying
+You said:
+1. AI Chatbot Identity:
+Name - Rynna
+Tone - Professional
+Personality - friendly bro-sis-hood
+
+2. Home/Landing page , will be like corporate page introducing the webapps , only after clicking things will the use be brought to browsing page, signup page or whatever
+
+3. price tier is a must, so that client didnt feel pressure to engage and can freely choose what suits their budget and needs.
+
+4. as you see fit, and please recommend path to scam-proof
+
+5. user level will be treated like games. And the price/income received by seller will act as experience point. and the price/amount paid by client will act as experience point. Users will have separate seller/client experience/level/title(we will decide on the stage and level for title later on). each level/title will unlock buff, some sort of benefits.
+
+6. we'll discuss this more in detail 
+
+7. im not sure what you mean.
+
+Haha i answered already. what else you wanna ask ?
+You said:
+Adjustment: User Level System - Lets make class system - 1) Seller(Digital) 2) Seller(Physical) 3) Client(Digital) 4) Client(Physical). With these classes, both client and seller status will be transparent to each other and both sides can decide to trust or not themselves. The XP needed to rise 1 level will be 1000, Level capped at 10 (meaning total spent/income rm10k, theres lower chance of people capable of spending 10k to scam right ? eventho we'll make this as scam-proof as possible). So in dashboard or profile, user will have 4 classes in total. They can see their stats in the profile/dashboard.
+ 
+Future Expansion Clarification:
+Jobs Board - lets keep this KIV, i have vision for this, but lets KIV this.
+Training / Upskill Tab - KIV
+AI Skill Tests - Definitely, user(sellers) can take this test with Rynna, and Rynna will access them and grade them. client can see either "Seller havent took Rynna's test yet" or "Client hides their grade". With this seller will feel the need to study and improve their basic knowledge at least to not let the seller doubt them and expose their grade for client to see ASAP. The grade will be Beginner/Intermediate/Expert(for now, we'll introduce more later). But of course, level and title of classes will always be visible.
+
+1. Rynna will ask user what language they prefer.
+2. Yes please. And i also want Rynna to be able to detect if there's any negative chat intent from both sides, Lets say if seller start using strong language, rynna will remind the user and alert me(cs or whatever in the background), if the reminder/warning is ignored 3 times, the user will be penalty and banned for 5 minutes from using chat feature and the other party(client) will see "seller will be back in 5 minutes". Of course we dont want to ruins both sides opportunities right ? but wrong, is wrong. Manner maketh man.
+3. This will depend on what the seller use. What's important is, the user have sent the snapped photo of the courier slip or sticker whatever they call it, and Rynna will input the detail from the picture into our system and the seller can send it to client via system. The detail cannot be input manually, to avoid scam(can we do this? lol).
+4. we can lower fee and faster payout or give out vouchers. We'll make it like fallout 4 perk selection. So that, once you make a choice, no more turning back.
+5. like what ? elaborate please
+You said:
+User Class System (confirmed) - Yup
+- I just wanna make sure we're on the same pages - I'll make example :
+Ahmad is a JomHustler fan and have all-rounder skill - in his dashboard/profile, he will see
+Account Level : 5 | Title : xxx
+- Client (Digital) level : 2 | Title : xxx
+- Client (Physical) level : 1 | Title : xxx
+- Seller (Digital) level : 1 | Title : xxx
+- Seller (Physical) level : 1 | Title : xxx
+
+(But of course for each class have their own dashboard to show how much the user made and spent)
+
+Oh and, dont use “User temporarily muted for 5 minutes.”. Use "“User temporarily offline for 5 minutes.”. Cuz we dont want the good side to be overthinking of the other side because of the notification alert.
+
+Perks & Buffs - For platforms, 10% fee is a must to generate income. But for all user starter, the fee will be 20%(may reduce to 10% by buffs). Also, there a total of 20 perks, perks can be select after rise 2 level, 4 classes = 40 level, 1 classes = 10 level. So each buff has it stages.
+
+(5) Social-Impact / Investment-Ready Angle — Elaboration --- Ahhh. I like the sound of this !
+
+
+
+
+✅ Pending Items to Clarify Next
+
+AI Skill Tests Flow – Want Rynna to ask multiple-choice (quiz style) or interactive tasks (e.g., code snippets / photo evaluation)? - Multiple choice is fine, we just want the seller at least know the basics at least. They can choose the difficulties. there will be 100 questions for each level(Beginner/Intermediate/Expert)
+
+Penalty System – After 3 temporary bans, should it escalate to longer ban / manual review? - 3 warnings > 5 mins banned > ban released > 3 warnings > 10 minutes banned(doubles) >ban released > 7 days no warnings > penalty reset
+
+Perk Tree UI – Want it animated (Fallout-style nodes + lines) or simpler table first? - Just make it talent tree for now
+
+Admin Logistics – Do you want Rynna to auto-generate weekly reports for you (CS summary, disputes, growth)? - KIV
+You said:
+depending on the 4 classes level, the account title will change uniquely, level 1 will have "novice" in the title, level 10, will have "legendary" in the title. So ,
+
+Buyer (Digital) got 10 titles
+Buyer (Hands-on) got 10 titles
+Seller (Digital) got 10
+Seller (Hands-on) got 10
+account levels have 40 unique title based on the 4 classes levels
+
+Lets see you generates them fantasy+logical style
+
+*Btw, im good with your overall proposal for now. 
+You said:
+Account level: 1 = Title Emerging Hustler
+Acount level: 40 = Legendary All-Rounder
+
+Between that, Rynna can access/analyse the user stats and grant them the unique title, and the title will be used across all user of the same stat: example:
+if A got L2/L1/L1/L1 = the title will follow the class title since all the other are L1, so no unique title, if B got L3/L4/L2/L5 = Rynna will generate a unique title for that particular stat the first time(if the title will be use for other user if reach the same stat). Meaning, if C got same classes level as B, Rynna will use same title, not generate new title. For the first created title, the user will have some sort of badge saying he/she's the first to earn the title. Only "The First" badge will maintained in the user's profile/dashboard, the title will not be recorded if new title achieved. and "The First" users will be recorded in platform database. Cuz we might wanna reward them one day in the future.
+You said:
+Lets KIV the perk for now. We can dev the perk later on
+You said:
+Lets tackle the homepage first
+You said:
+All looks good. You still remember everything the we discussed for this project even from the past few hours right ?
+
+1. Im not sure of the color, i cant picture it yet
+2. 3d illustration is nice + responsive
+3. lets design Rynna as a 3d Orb of Intelligent rotating like a sphere with particles/dust/constellation connecting to each other and slight sparks like thunder above the cloud and the base color is neon cyan + purple like DevMonarch. Can you picture it how i meant ? Well, at least thats how we create Rynna for now, later on we'll give it 3d body or whatever.
+You said:
+yup, lets go with that
+You said:
+yes
+You said:
+I think we'll just build Rynna up to this point of discussion, we can upgrade Rynna later after the webapps is MVP'd.
+You said:
+Wait. So far we have the complete general(semi-detailed) vision of the project yea ? So for this project, since we already discussed in detailed up until the homepage, can we proceed like: Start building > homepage frontend > homepage backend > review checklist > homepage is 100% > review next step > discuss next page > continue building > next page frontend > next page backend > repeat. Can we progress like this ? Since we already have the full semi-detailed of the vision, can we build one page at a time? Because, last time when we build SleepInn, we started with backend, but because i cant see the progress from ui, its hard to detect progress, then after we completed the backend, when we start building frontend, and tried to wired it with backend, theres too much blocker. Dont you think we should tackle this 1-by-1 ? Or should we complete all frontend first, then wired them with backend as i go ? What do you think ? 

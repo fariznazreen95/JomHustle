@@ -1,0 +1,164 @@
+export default function HomePage() {
+  return (
+    <main className="min-h-screen bg-[#020617] text-[#F9FAFB] flex flex-col relative overflow-hidden">
+      {/* Subtle ambient glow */}
+      <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#22D3EE]/18 via-[#0B1120]/60 to-[#A855F7]/20 blur-3xl" />
+
+      {/* Top Nav */}
+      <header className="border-b border-[#1E293B] bg-[#020617]/90 backdrop-blur-md relative z-10">
+        <div className="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
+          {/* Logo */}
+          <div className="flex items-center gap-2">
+            <span
+              className="h-9 w-9 rounded-full 
+              bg-gradient-to-tr from-[#22D3EE] via-[#38BDF8] to-[#A855F7]
+              shadow-[0_0_16px_rgba(56,189,248,0.6)]"
+            />
+            <span className="font-semibold tracking-tight">
+              Jom
+              <span className="text-[#22D3EE]">
+                Hustle
+              </span>
+            </span>
+          </div>
+
+          {/* Nav */}
+          <nav className="hidden md:flex items-center gap-6 text-sm text-[#9CA3AF]">
+            {["Browse Gigs", "Become a Hustler", "How It Works"].map((item) => (
+              <button
+                key={item}
+                className="relative transition-colors hover:text-[#22D3EE]"
+              >
+                {item}
+              </button>
+            ))}
+          </nav>
+
+          {/* Auth */}
+          <div className="flex items-center gap-3">
+            <button className="text-sm text-[#9CA3AF] hover:text-[#22D3EE] transition">
+              Log in
+            </button>
+            <button
+              className="text-sm rounded-full px-4 py-1.5 
+              bg-[#22D3EE] hover:bg-[#06B6D4] text-[#020617] font-medium transition
+              shadow-[0_0_12px_rgba(34,211,238,0.6)]"
+            >
+              Sign up
+            </button>
+          </div>
+        </div>
+      </header>
+
+      {/* Hero */}
+      <section className="flex-1 relative z-10">
+        <div className="mx-auto max-w-6xl px-4 py-10 md:py-16 grid md:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)] gap-10 items-center">
+          {/* Left: Copy */}
+          <div className="space-y-6">
+            <p className="text-xs font-semibold text-[#A855F7] uppercase tracking-[0.25em]">
+              MALAYSIA · GIG MARKETPLACE
+            </p>
+
+            <h1 className="text-3xl md:text-5xl font-semibold leading-tight">
+              Turn your skills into XP,
+              <br />
+              and your hustle into income.
+            </h1>
+
+            <p className="text-[#9CA3AF] text-sm md:text-base max-w-lg">
+              JomHustle connects local clients with trusted hustlers, backed by
+              gamified XP, tiers, and an AI sidekick that keeps everyone on
+              track.
+            </p>
+
+            {/* CTAs */}
+            <div className="flex flex-wrap gap-3">
+              <button
+                className="rounded-full px-5 py-2 text-sm font-medium 
+                bg-[#22D3EE] hover:bg-[#06B6D4] text-[#020617] transition
+                shadow-[0_0_14px_rgba(34,211,238,0.7)]"
+              >
+                Find a Hustler
+              </button>
+              <button
+                className="rounded-full px-5 py-2 text-sm font-medium 
+                border border-[#1E293B] text-[#E5E7EB]
+                hover:border-[#A855F7] hover:text-[#A855F7] transition"
+              >
+                Start Hustling
+              </button>
+            </div>
+
+            <p className="text-xs text-[#6B7280] mt-2">
+              Early beta · XP & tiers, Rynna AI assistant, and behavior system coming soon.
+            </p>
+          </div>
+
+          {/* Right: Rynna / Stats */}
+          <div className="relative h-64 md:h-80">
+            {/* Neon glass card */}
+            <div
+              className="absolute inset-0 rounded-3xl 
+              bg-[#020617]/85 border border-[#1F2937] backdrop-blur-xl
+              shadow-[0_18px_40px_rgba(15,23,42,0.75)]
+              flex flex-col justify-between p-5"
+            >
+              <div>
+                <p className="text-xs font-medium text-[#A855F7] mb-1">
+                  Live beta snapshot
+                </p>
+                <p className="text-sm text-[#E5E7EB]">
+                  Rynna is watching over current hustles…
+                </p>
+              </div>
+
+              <div className="grid grid-cols-3 gap-3 text-xs">
+                <div className="rounded-xl bg-[#020617] border border-[#1F2937] p-3">
+                  <p className="text-[#9CA3AF]">Active gigs</p>
+                  <p className="text-lg font-semibold text-[#22D3EE]">
+                    128
+                  </p>
+                </div>
+                <div className="rounded-xl bg-[#020617] border border-[#1F2937] p-3">
+                  <p className="text-[#9CA3AF]">Avg. rating</p>
+                  <p className="text-lg font-semibold text-[#22C55E]">
+                    4.9
+                  </p>
+                </div>
+                <div className="rounded-xl bg-[#020617] border border-[#1F2937] p-3">
+                  <p className="text-[#9CA3AF]">XP earned</p>
+                  <p className="text-lg font-semibold text-[#A855F7]">
+                    86k
+                  </p>
+                </div>
+              </div>
+
+              <div className="text-[11px] text-[#6B7280]">
+                Rynna: “Behave, hustle clean, and level up. No drama, only grind.”
+              </div>
+            </div>
+
+            {/* Focused glow behind card */}
+            <div
+              className="pointer-events-none absolute -inset-8 -z-10 
+              bg-gradient-to-br from-[#22D3EE]/35 via-[#0B1120]/80 to-[#A855F7]/35 
+              blur-3xl"
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="border-t border-[#1E293B] bg-[#020617]/90 backdrop-blur-md relative z-10">
+        <div className="mx-auto max-w-6xl px-4 py-4 flex flex-col md:flex-row items-center justify-between gap-2">
+          <p className="text-xs text-[#6B7280]">
+            © {new Date().getFullYear()} JomHustle. Built on Rayn Universal Stack v1.
+          </p>
+          <p className="text-[11px] text-[#6B7280]">
+            Neon hybrid palette · Dark mode edition.
+          </p>
+        </div>
+      </footer>
+    </main>
+  );
+}

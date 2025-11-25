@@ -1,0 +1,267 @@
+here’s the complete, detailed vision of JomHustle (everything we’ve discussed so far) formatted in clean Markdown, ready to paste under your Projects tab.
+
+🧱 JomHustle – Malaysia’s Local Gig Ecosystem
+🔖 Overview
+
+JomHustle (or MyHustler) is a Malaysian-based gig platform where anyone with skill — digital or hands-on — can earn.
+The mission: remove excuses, empower hidden talent, and make hustling noble again.
+
+🌍 Core Purpose
+
+Help Malaysians (students, workers, freelancers, craftsmen) find paid opportunities.
+
+Unite digital (web, design, editing, coding) and physical (metalwork, carpentry, repair) workers under one system.
+
+Build trust through a class system, AI moderation, and an anti-scam escrow flow.
+
+Position as a social-impact startup to attract local investors and government support.
+
+🧩 System Vision
+1️⃣ User Classes (4-Track System)
+
+Each user has four concurrent “class levels”:
+
+Class	Type	XP Source	Purpose
+Buyer (Digital)	Online buyers	RM spent	Credibility for digital work
+Buyer (Hands-On)	Physical job clients	RM spent	Trust for fabrication/service
+Seller (Digital)	Online service providers	RM earned	Growth for freelancers
+Seller (Hands-On)	Fabricators, on-site workers	RM earned	Growth for skilled trades
+
+XP = RM1 → 1 XP
+
+1000 XP = 1 Level (Level Cap = 10)
+
+Each user shows all 4 tracks on their profile dashboard.
+
+Every class has its own dashboard tab (income/spend graphs, orders, perks).
+
+2️⃣ Account Levels & Titles
+
+Account Level 1: Emerging Hustler
+
+Account Level 40: Legendary All-Rounder
+
+Between them, Rynna auto-generates unique hybrid titles based on class level combos.
+
+If a combination appears for the first time → Rynna assigns a new title and flags the user as “The First” (badge + permanent record).
+
+Later users with the same stats reuse the same title.
+
+3️⃣ Fee & Perk System
+
+Base platform fee: 20% (for all starters).
+
+Can be reduced to 10% via perk selection.
+
+4 class trees × 20 perks each (locked for now; KIV until MVP).
+
+Perks unlock every 2 levels (no respec, Fallout-style talent tree).
+
+4️⃣ Chat Moderation & Behavior Rules
+
+Powered by Rynna (AI Orb).
+
+Detects negative intent / profanity → warns user politely.
+
+3 warnings → 5-minute “offline” cooldown (status shows “User temporarily offline for 5 minutes.”)
+
+Repeat → 10-minute cooldown.
+
+7 days clean = reset.
+
+Logs all flagged cases for admin review.
+
+5️⃣ AI Skill Test System
+
+Sellers can take Rynna’s Skill Test (MCQ-based).
+
+Choose difficulty: Beginner / Intermediate / Expert.
+
+100 questions per level (randomized).
+
+Grades shown as badges on profile.
+
+Clients see:
+
+“Seller hasn’t taken Rynna’s test yet”
+
+or “Grade hidden by seller.”
+
+6️⃣ Escrow & Courier Verification
+
+Digital Orders
+
+Buyer pays → funds held in escrow.
+
+Seller delivers → buyer has 3 days to review.
+
+Accept = release; no response = auto-release.
+
+Rynna logs chat summary + delivery note for dispute-proofing.
+
+Physical Orders
+
+Buyer pays → escrow.
+
+Seller works → ships with courier.
+
+Uploads courier slip photo.
+
+Rynna OCR reads tracking number (manual entry locked).
+
+Buyer gets verified tracking link.
+
+Delivery confirmed → 24–48h buffer → auto-release.
+
+7️⃣ Social-Impact / Investment Layer
+
+Landing Section:
+
+“We empower Malaysians to turn skills into income — digital or hands-on.”
+
+Impact Dashboard:
+
+RM earned for Malaysians
+
+Active skills count
+
+Jobs completed
+
+Cities connected
+
+Future hooks:
+
+“Partner with Us” (schools, TVET, incubators)
+
+“Hall of Fame” for The First achievers
+
+🤖 Rynna v1 — The Orb of Intelligent Sparks
+Core Identity
+
+Name: Rynna
+
+Tone: Professional but friendly (bro-sis energy)
+
+Personality: Warm, helpful, focused
+
+Form: Intelligent 3D orb (neon cyan + purple energy core)
+
+Purpose:
+
+Site guide + gig assistant
+
+Chat monitor & summary writer
+
+Generates titles + grades skill tests
+
+Orb Visual Behavior
+State	Description
+Idle	Slow rotation, cyan glow, gentle breathing pulse
+Listening	Halo pulse syncs with voice waveform
+Thinking	Lines contract inward, purple hue deepens
+Speaking	Bright arcs flash, core flares per word
+Alert	Amber highlights flicker
+Resting	Dim blue hue, slow pulse
+
+Orb Technical Details
+
+Built with Three.js (WebGL)
+
+Mobile fallback → WebM animation
+
+~60 FPS target
+
+50 orbiting particles max (constellation lines + spark arcs)
+
+Color palette:
+
+Core: #00FFFF (cyan glow)
+
+Halo: #A020F0 (deep purple)
+
+🏠 Homepage Design (Phase 1 Build)
+Section	Purpose
+Navbar	Logo + Nav + Login + Rynna bubble
+Hero	“Everyone has a skill. Let’s turn it into income.” + 3D animation
+Mission/Impact Block	Counters (RM earned, users, cities)
+How It Works	3-step diagram
+Dual World Panels	Digital vs Physical work showcase
+Meet Rynna	Orb intro & CTA to chat
+Testimonials	User success stories
+Impact & Partner Pitch	CSR appeal, RM stats
+Final CTA	“Ready to Hustle?” sign-up buttons
+Footer	About · Terms · Categories · Social links
+
+💻 Tech Stack (Rayn Universal Stack v1)
+
+Frontend: Next.js (TypeScript + Tailwind + shadcn/ui)
+
+Backend: Supabase (Auth + Postgres + Storage)
+
+ORM: Drizzle ORM
+
+AI Layer: Ollama (local) → OpenAI / Claude (cloud)
+
+Infra: Vercel
+
+Runtime: Node 20 + pnpm
+
+Testing: Vitest + ESLint + Prettier
+
+Container: Docker (local)
+
+Payments: Stripe MYR + FPX + DuitNow
+
+⚙️ MVP Development Plan
+✅ Phase 1: Scaffold
+
+Set up Next.js + Supabase + Drizzle
+
+Add base layout & theme tokens
+
+Rynna Orb placeholder
+
+Global components (Button, Card, SectionHeader)
+
+Home route /
+
+🧱 Phase 2: Homepage Vertical Slice
+
+Build homepage UI (sections above)
+
+Connect /api/public/metrics
+
+Use Drizzle + Supabase for dummy data
+
+Integrate animated counters
+
+Wire Rynna orb (idle + chat popup)
+
+Review → mark as 100%
+
+🔁 Phase 3+: Repeat per page
+
+Design → Frontend → Backend slice → Wire → Review
+
+Apply checklist (perf, a11y, UX, DB integrity) per page
+
+Merge → deploy → next page
+
+🧭 Guiding Principles
+
+Build page-by-page, not full backend first (avoid SleepInn blockers).
+
+Each page = fully functional vertical slice.
+
+Mock → Live → Review → Next.
+
+Keep Rynna modular (independent component).
+
+Future-proof schema for AI and social impact tracking.
+
+📌 Current Status
+
+✅ Vision locked
+✅ Homepage structure finalized
+✅ Rynna v1 defined
+🕐 Next: Start Homepage Vertical Slice Build
